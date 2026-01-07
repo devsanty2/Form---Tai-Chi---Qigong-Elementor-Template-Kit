@@ -1,0 +1,1009 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Form - Tai Chi & Qigong Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/awakenedtemplates.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blank",
+            "screenshot": "screenshots\/blank.jpg",
+            "source": "templates\/blank.json",
+            "preview_url": "https:\/\/awakenedtemplates.com\/form\/template-kit\/blank\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/awakenedtemplates.com\/form\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Fees",
+            "screenshot": "screenshots\/fees.jpg",
+            "source": "templates\/fees.json",
+            "preview_url": "https:\/\/awakenedtemplates.com\/form\/template-kit\/fees\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Schedule",
+            "screenshot": "screenshots\/schedule.jpg",
+            "source": "templates\/schedule.json",
+            "preview_url": "https:\/\/awakenedtemplates.com\/form\/template-kit\/schedule\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Classes",
+            "screenshot": "screenshots\/classes.jpg",
+            "source": "templates\/classes.json",
+            "preview_url": "https:\/\/awakenedtemplates.com\/form\/template-kit\/classes\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Class Single",
+            "screenshot": "screenshots\/class-single.jpg",
+            "source": "templates\/class-single.json",
+            "preview_url": "https:\/\/awakenedtemplates.com\/form\/template-kit\/class-single\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/awakenedtemplates.com\/form\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Qigong",
+            "screenshot": "screenshots\/qigong.jpg",
+            "source": "templates\/qigong.json",
+            "preview_url": "https:\/\/awakenedtemplates.com\/form\/template-kit\/qigong\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Workshop",
+            "screenshot": "screenshots\/workshop.jpg",
+            "source": "templates\/workshop.json",
+            "preview_url": "https:\/\/awakenedtemplates.com\/form\/template-kit\/workshop\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/awakenedtemplates.com\/form\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/awakenedtemplates.com\/form\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Ultimate Addons for Elementor Lite",
+            "version": "2.2.0",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.27.6",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "form01.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form01-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 184511,
+            "dimensions": [
+                1400,
+                933
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/couple-practicing-tai-chi-UT657HL"
+        },
+        {
+            "filename": "form02.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form02-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/workshop.json",
+                    "name": "Workshop"
+                }
+            ],
+            "filesize": 50734,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/people-practicing-thai-chi-in-park-PL8X4EU"
+        },
+        {
+            "filename": "form03.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form03.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/class-single.json",
+                    "name": "Class Single"
+                },
+                {
+                    "source": "templates\/workshop.json",
+                    "name": "Workshop"
+                }
+            ],
+            "filesize": 48999,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-woman-in-white-clothing-stretches-her-arms-wide--5UTT8V7"
+        },
+        {
+            "filename": "form04.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form04-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 188139,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/landmark-photography-of-trees-near-rocky-mountain-under-blue-skies-daytime-ndN00KmbJ1c"
+        },
+        {
+            "filename": "form05.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form05-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/workshop.json",
+                    "name": "Workshop"
+                }
+            ],
+            "filesize": 58963,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/asian-woman-wrapping-arms-around-air-before-hersel-Y9Z6QGH"
+        },
+        {
+            "filename": "form07.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form07-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 64501,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/chinese-practicing-tai-ji-PLR3SQP"
+        },
+        {
+            "filename": "form08.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form08.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 16020,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/senior-master-practicing-qi-qong-taijiquan-QREXTHZ"
+        },
+        {
+            "filename": "form29.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form29-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/qigong.json",
+                    "name": "Qigong"
+                },
+                {
+                    "source": "templates\/workshop.json",
+                    "name": "Workshop"
+                }
+            ],
+            "filesize": 64327,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/delighted-senior-couple-practicing-tai-chi-chuan-i-QG8JTQA"
+        },
+        {
+            "filename": "form16.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form16.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 217790,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/unsplash.com\/photos\/sun-light-passing-through-green-leafed-tree-EwKXn5CapA4"
+        },
+        {
+            "filename": "form09.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form09-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 39163,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/practicing-tai-chi-in-a-sunny-park-setting-3EJ3J2S"
+        },
+        {
+            "filename": "form10.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form10.jpg",
+            "templates": [
+                {
+                    "source": "templates\/fees.json",
+                    "name": "Fees"
+                }
+            ],
+            "filesize": 84145,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/practicing-tai-chi-in-outdoor-park-setting-D37SAE9"
+        },
+        {
+            "filename": "ico-01.png",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/ico-01.png",
+            "templates": [
+                {
+                    "source": "templates\/fees.json",
+                    "name": "Fees"
+                }
+            ],
+            "filesize": 919,
+            "dimensions": [
+                48,
+                48
+            ],
+            "image_source": "self_created",
+            "image_urls": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/ico-01.png"
+        },
+        {
+            "filename": "ico-02.png",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/ico-02.png",
+            "templates": [
+                {
+                    "source": "templates\/fees.json",
+                    "name": "Fees"
+                }
+            ],
+            "filesize": 1150,
+            "dimensions": [
+                48,
+                48
+            ],
+            "image_source": "self_created",
+            "image_urls": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/ico-02.png"
+        },
+        {
+            "filename": "ico-03.png",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/ico-03.png",
+            "templates": [
+                {
+                    "source": "templates\/fees.json",
+                    "name": "Fees"
+                }
+            ],
+            "filesize": 1369,
+            "dimensions": [
+                48,
+                48
+            ],
+            "image_source": "self_created",
+            "image_urls": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/ico-03.png"
+        },
+        {
+            "filename": "form14.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form14-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/schedule.json",
+                    "name": "Schedule"
+                }
+            ],
+            "filesize": 61728,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/practicing-tai-chi-outdoors-on-sunny-day-in-park-FJFZDN9"
+        },
+        {
+            "filename": "form11.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form11-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/schedule.json",
+                    "name": "Schedule"
+                },
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/qigong.json",
+                    "name": "Qigong"
+                }
+            ],
+            "filesize": 55989,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/group-of-senior-people-doing-qigong-exercise-TLQDV29"
+        },
+        {
+            "filename": "form12.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form12-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/schedule.json",
+                    "name": "Schedule"
+                },
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/qigong.json",
+                    "name": "Qigong"
+                }
+            ],
+            "filesize": 30070,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/female-student-and-master-standing-in-qigong-pose-2HYAXMN"
+        },
+        {
+            "filename": "form13.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form13-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/schedule.json",
+                    "name": "Schedule"
+                },
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/qigong.json",
+                    "name": "Qigong"
+                }
+            ],
+            "filesize": 80973,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/couple-of-senior-masters-practicing-qi-qong-taijiq-ZH8J3XC"
+        },
+        {
+            "filename": "form32.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form32-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                },
+                {
+                    "source": "templates\/workshop.json",
+                    "name": "Workshop"
+                }
+            ],
+            "filesize": 81503,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/hispanic-man-working-out-yoga-in-basic-standing-as-RF2SECK"
+        },
+        {
+            "filename": "form33.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form33.jpg",
+            "templates": [
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 78330,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/gray-stones-t1XLQvDqt_4"
+        },
+        {
+            "filename": "logo-1.png",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/logo-1.png",
+            "templates": [
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                }
+            ],
+            "filesize": 2314,
+            "dimensions": [
+                142,
+                45
+            ],
+            "image_source": "self_created",
+            "image_urls": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/logo-1.png"
+        },
+        {
+            "filename": "logo-2.png",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/logo-2.png",
+            "templates": [
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                }
+            ],
+            "filesize": 2813,
+            "dimensions": [
+                156,
+                62
+            ],
+            "image_source": "self_created",
+            "image_urls": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/logo-2.png"
+        },
+        {
+            "filename": "logo-3.png",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/logo-3.png",
+            "templates": [
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                }
+            ],
+            "filesize": 1518,
+            "dimensions": [
+                177,
+                15
+            ],
+            "image_source": "self_created",
+            "image_urls": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/logo-3.png"
+        },
+        {
+            "filename": "logo-4.png",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/logo-4.png",
+            "templates": [
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                }
+            ],
+            "filesize": 1846,
+            "dimensions": [
+                78,
+                48
+            ],
+            "image_source": "self_created",
+            "image_urls": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/logo-4.png"
+        },
+        {
+            "filename": "form19.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form19-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                }
+            ],
+            "filesize": 135847,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/waterfalls-near-mountains-during-daytime-sa4TE0-MrOw"
+        },
+        {
+            "filename": "form20.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form20.jpg",
+            "templates": [
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                }
+            ],
+            "filesize": 46515,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/chinese-practicing-tai-ji-PKH6FSV"
+        },
+        {
+            "filename": "form21.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form21-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                }
+            ],
+            "filesize": 112580,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/family-exercising-in-city-park-JA8CXK9"
+        },
+        {
+            "filename": "form31.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form31-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/classes.json",
+                    "name": "Classes"
+                },
+                {
+                    "source": "templates\/workshop.json",
+                    "name": "Workshop"
+                }
+            ],
+            "filesize": 82795,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/millenial-young-woman-blonde-short-hair-outdoor-sm-P9CTVD9"
+        },
+        {
+            "filename": "form22.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form22.jpg",
+            "templates": [
+                {
+                    "source": "templates\/class-single.json",
+                    "name": "Class Single"
+                }
+            ],
+            "filesize": 117513,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/man-exercising-with-personal-trainer-A7CGW56"
+        },
+        {
+            "filename": "form23.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form23-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/class-single.json",
+                    "name": "Class Single"
+                },
+                {
+                    "source": "templates\/qigong.json",
+                    "name": "Qigong"
+                }
+            ],
+            "filesize": 87258,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/millenial-young-woman-blonde-short-hair-outdoor-sm-FSBDD3U"
+        },
+        {
+            "filename": "form17.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form17-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/class-single.json",
+                    "name": "Class Single"
+                },
+                {
+                    "source": "templates\/workshop.json",
+                    "name": "Workshop"
+                }
+            ],
+            "filesize": 214678,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/aerial-photography-of-cliffs-zjyP-UYI-ko"
+        },
+        {
+            "filename": "form24.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form24-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 90100,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/practicing-tai-chi-in-tranquil-park-setting-outdoo-SE353Q8"
+        },
+        {
+            "filename": "form25.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form25-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 43469,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/woman-doing-tai-chi-breathing-exercise-2SGET2D"
+        },
+        {
+            "filename": "person03.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/person03.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/qigong.json",
+                    "name": "Qigong"
+                }
+            ],
+            "filesize": 72974,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-a-young-woman-with-black-hair-tied-in--5WQAQ7B"
+        },
+        {
+            "filename": "person02.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/person02.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 117752,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/businessman-looking-at-the-camera-and-smile-while--7H26JTN"
+        },
+        {
+            "filename": "person01.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/person01.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 58663,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/its-the-student-life-for-me-36PLR92"
+        },
+        {
+            "filename": "person04.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/person04.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 87496,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/blonde-woman-in-green-sweater-in-cafe-495NUZE"
+        },
+        {
+            "filename": "form27.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form27.jpg",
+            "templates": [
+                {
+                    "source": "templates\/qigong.json",
+                    "name": "Qigong"
+                }
+            ],
+            "filesize": 241668,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/forest-under-white-sky-p4orVxNl5Ko"
+        },
+        {
+            "filename": "form28.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form28-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/qigong.json",
+                    "name": "Qigong"
+                }
+            ],
+            "filesize": 40487,
+            "dimensions": [
+                900,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/man-doing-single-whip-exercise-ELQM4RU"
+        },
+        {
+            "filename": "form18.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form18-800x573.jpg",
+            "templates": [
+                {
+                    "source": "templates\/qigong.json",
+                    "name": "Qigong"
+                },
+                {
+                    "source": "templates\/workshop.json",
+                    "name": "Workshop"
+                }
+            ],
+            "filesize": 224172,
+            "dimensions": [
+                1200,
+                859
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/green-bamboo-sticks-during-daytime-QbDXTPCB4Q0"
+        },
+        {
+            "filename": "form30.jpg",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form30.jpg",
+            "templates": [
+                {
+                    "source": "templates\/workshop.json",
+                    "name": "Workshop"
+                }
+            ],
+            "filesize": 104501,
+            "dimensions": [
+                600,
+                900
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/full-length-view-of-active-retired-senior-couple-p-X65MR7J"
+        },
+        {
+            "filename": "form-tai-chi-qigong-elementor-template-kit-awakenedtemplates.png",
+            "thumbnail_url": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form-tai-chi-qigong-elementor-template-kit-awakenedtemplates.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 1732,
+            "dimensions": [
+                118,
+                31
+            ],
+            "image_source": "self_created",
+            "image_urls": "https:\/\/awakenedtemplates.com\/form\/wp-content\/uploads\/sites\/21\/2025\/02\/form-tai-chi-qigong-elementor-template-kit-awakenedtemplates.png"
+        }
+    ]
+}
